@@ -1,0 +1,109 @@
+/* General body styling */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0a0a1a; /* dark background */
+    color: #00ffff;       /* neon cyan text */
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111133;
+    padding: 10px 20px;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+nav h1 {
+    font-size: 1.5em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #00ffff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff00ff;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+
+/* Inputs and buttons */
+input[type="text"] {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    width: 250px;
+    outline: none;
+}
+
+button {
+    padding: 10px 15px;
+    background: #00ffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #111133;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff00ff;
+    color: white;
+}
+
+/* Task list */
+ul {
+    margin-top: 20px;
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    padding: 10px;
+    background: #111133;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+/* Dark mode toggle */
+body.dark {
+    background: #000000;
+    color: #00ffcc;
+}
+
+body.dark nav {
+    background: #222244;
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+body.dark button {
+    background: #00ffcc;
+    color: #000000;
+}
+
+body.dark button:hover {
+    background: #ff00ff;
+    color: #ffffff;
+}
